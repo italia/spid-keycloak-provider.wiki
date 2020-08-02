@@ -1,0 +1,7 @@
+0. [[Home|Home]]
+1. [[Installing the SPID provider|Installing-SPID-provider]]
+2. [[Defining SPID IdPs|Defining-SPID-IdPs]]
+3. [[Generating SP metadata|Generating-SP-metadata]]
+4. [[Mapping SPID attributes|Mapping-SPID-attributes]]
+5. [[Triggering SPID authentication|Triggering-SPID-authentication]]
+6. [[Handling user federation|Handling-user-federation]]
