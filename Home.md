@@ -6,7 +6,7 @@ The required configuration steps should follow this sequence:
 
 0. [[Installing the SPID provider|Installing-SPID-provider]]
 1. [[Defining SPID IdPs|Defining-SPID-IdPs]]
-2. [[Mapping SPID attributes|Mapping-SPID-attributes]]
-3. [[Generating SP metadata|Generating-SP-metadata]]
+2. [[Generating SP metadata|Generating-SP-metadata]]
+3. [[Mapping SPID attributes|Mapping-SPID-attributes]]
 4. [[Triggering SPID authentication|Triggering-SPID-authentication]]
 5. [[Handling user federation|Handling-user-federation]]
