@@ -47,4 +47,4 @@ mapping table here for sake of consistency:
 | Company Address | SPID Attribute Importer | registeredOffice | spid-registeredOffice |
 | VAT Number      | SPID Attribute Importer | ivaCode          | spid-ivaCode          |
 
-Once mappings have to be created for all SPID IdPs, we have to [[configure the Authentication flow|Configuring-the-Authentication-Flow]].
+Once mappings have been created for all SPID IdPs, we have to [[configure the Authentication flow|Configuring-the-Authentication-Flow]].
