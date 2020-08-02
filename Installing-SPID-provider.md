@@ -4,6 +4,8 @@ In order to setup the SPID provider, you will need:
 * A working installation of Keycloak version 12.0.0, compiled with a couple of not-yet-merged extra pull requests. You will have to build it yourself, but it's not hard!
 * The compiled module of this Keycloak SPID Provider.
 
+_TIP: If you can wait a bit, things are going to be easier once Keycloak 12.0.0 final is released._
+
 ## Build requirements
 * git
 * JDK8+
