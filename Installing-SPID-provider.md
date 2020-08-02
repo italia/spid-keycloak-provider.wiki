@@ -26,7 +26,9 @@ mvn clean package
 This will generate the archive `./target/keycloak-spid-provider.jar`.
 
 ## Installation
-Installing the provider is as easy as copying the generated archive to Keycloak standalone/deployments folder.
+This provider should be deployed as a module, i.e. copied under `{$KEYCLOAK_PATH}/standalone/deployments/`, 
+with the right permissions. Keycloak will take care of loading the module, no restart needed.
+
 I suggest using the install command in order to copy the archive with the correct user and group permissions:
 
 ```
