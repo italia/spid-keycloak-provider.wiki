@@ -28,6 +28,6 @@ Here you can specify which SPID Level you want to request to the IdP:
     * `https://www.spid.gov.it/SpidL2`
     * `https://www.spid.gov.it/SpidL1`
 
-    _TIP: Remember to click the + symbol after adding an element, otherwise it won't be saved!_
+    _TIP: Remember to click the `+` symbol after adding an element, otherwise it won't be saved!_
 
 Repeat the operations above for each of the SPID IdPs. Now we are ready to [[compile our Service Provider metadata|Generating-SP-metadata]].
