@@ -3,5 +3,5 @@
 2. [[Defining SPID IdPs|Defining-SPID-IdPs]]
 3. [[Generating SP metadata|Generating-SP-metadata]]
 4. [[Mapping SPID attributes|Mapping-SPID-attributes]]
-5. [[Triggering SPID authentication|Triggering-SPID-authentication]]
-6. [[Handling user federation|Handling-user-federation]]
+5. [[Configuring the Authentication Flow|Configuring-the-Authentication-Flow]]
+6. [[Triggering SPID authentication|Triggering-SPID-authentication]]
