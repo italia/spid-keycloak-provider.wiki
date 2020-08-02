@@ -4,9 +4,9 @@ Here I'll try to document the steps required to successfully integrate your Keyc
 
 The required configuration steps should follow this sequence:
 
-0. [[Installing the SPID provider|Installing-SPID-provider]]
-1. [[Defining SPID IdPs|Defining-SPID-IdPs]]
-2. [[Generating SP metadata|Generating-SP-metadata]]
-3. [[Mapping SPID attributes|Mapping-SPID-attributes]]
-4. [[Triggering SPID authentication|Triggering-SPID-authentication]]
-5. [[Handling user federation|Handling-user-federation]]
+1. [[Installing the SPID provider|Installing-SPID-provider]]
+2. [[Defining SPID IdPs|Defining-SPID-IdPs]]
+3. [[Generating SP metadata|Generating-SP-metadata]]
+4. [[Mapping SPID attributes|Mapping-SPID-attributes]]
+5. [[Triggering SPID authentication|Triggering-SPID-authentication]]
+6. [[Handling user federation|Handling-user-federation]]
