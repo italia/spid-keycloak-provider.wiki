@@ -9,13 +9,13 @@ downloaded above. Click on the `Import` button;
 
 ### Main section
   * **Alias**: enter a name for the provider.  
-    _TIP: since it will be used as an URL component, avoid spaces_;
+    _TIP: since it will be used as an URL component, avoid entering space characters_;
   * **Trust Email**: set to `ON`;
-  * **Sync Mode**: `Force`. This setting always updates the user data in Keycloak with the latest from the SPID IdP;
+  * **Sync Mode**: set to `Force`. This setting always updates the user data in Keycloak with the latest from the SPID IdP;
 
 ### SAML Config section
   * **Principal Type**: set to `Attribute [Name]`;
-  * **Principal Attribute**: appears when Principal Type is set. Set it to `fiscalNumber`;
+  * **Principal Attribute**: appears when `Principal Type` is set. Set it to `fiscalNumber`;
   * **SAML Signature Key Name**: set to `None`;
   * **Attribute Consuming Service Index**: set to `1`. This corresponds to the index of the Attribute Consuming Service defined in your SP metadata - if you have more than one, you can change it to the value you need.
 
