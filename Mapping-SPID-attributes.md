@@ -30,20 +30,21 @@ Keycloak attributes. Use the following table as a reference for the three mapper
 
 ## Other attributes
 All of the other SPID attributes are optional and follow the same convention. I'll leave the 
-mapping table for sake of consistency:
+mapping table here for sake of consistency:
 
-| Name            | Mapper Type             | Attribute Name | User Attribute Name |
-|-----------------|-------------------------|----------------|---------------------|
-| SPID Code       | SPID Attribute Importer | spidCode       | email               |
-| Gender          | SPID Attribute Importer | gender         | email               |
-| Birth Date      | SPID Attribute Importer | email          | email               |
-| Place of Birth  | SPID Attribute Importer | email          | email               |
-| County of Birth | SPID Attribute Importer | email          | firstName           |
-| Mobile Phone    | SPID Attribute Importer | email          | email               |
-| Address         | SPID Attribute Importer | email          | email               |
-| Digital Address | SPID Attribute Importer | email          | email               |
-| Company Name    | SPID Attribute Importer | email          | lastName            |
-| Company Address | SPID Attribute Importer | email          | email               |
-| VAT Number      | SPID Attribute Importer | email          | email               |
+| Name            | Mapper Type             | Attribute Name   | User Attribute Name   |
+|-----------------|-------------------------|------------------|-----------------------|
+| SPID Code       | SPID Attribute Importer | spidCode         | spid-spidCode         |
+| Tax Id          | SPID Attribute Importer | fiscalNumber     | spid-fiscalNumber     |
+| Gender          | SPID Attribute Importer | gender           | spid-gender           |
+| Date of Birth   | SPID Attribute Importer | dateOfBirth      | spid-dateOfBirth      |
+| Place of Birth  | SPID Attribute Importer | placeOfBirth     | spid-placeOfBirth     |
+| County of Birth | SPID Attribute Importer | countyOfBirth    | spid-countyOfBirth    |
+| Mobile Phone    | SPID Attribute Importer | mobilePhone      | spid-mobilePhone      |
+| Address         | SPID Attribute Importer | address          | spid-address          |
+| Digital Address | SPID Attribute Importer | digitalAddress   | spid-digitalAddress   |
+| Company Name    | SPID Attribute Importer | companyName      | spid-companyName      |
+| Company Address | SPID Attribute Importer | registeredOffice | spid-registeredOffice |
+| VAT Number      | SPID Attribute Importer | ivaCode          | spid-ivaCode          |
 
-TODO
+Once mappings have to be created for all SPID IdPs, we have to [[configure the Authentication flow|Configuring-the-Authentication-Flow]].
