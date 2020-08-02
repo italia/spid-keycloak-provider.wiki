@@ -6,6 +6,9 @@ _TIP: Make sure to give a sensible name to the downloaded documents, because the
 
 Now that you have the _N_ documents on your disk, copy one of them into a new one called `spmetadata.xml`. We will add the required sections to this document.
 
+## Removing the KeyName from the certificates
+First, remove any <KeyName> element from the document as they are not supported by some SPID IdPs (e.g. the SPID TestEnv).
+
 ## Joining the Assertion Consumer Services
 For each document you have downloaded, find its `AssertionConsumerService` element and copy it under the `SPSSODescriptor` in `spmetadata.xml`. Make sure to update the `index` attribute - there must not be any duplicates.
 
