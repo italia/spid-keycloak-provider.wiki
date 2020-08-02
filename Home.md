@@ -1,8 +1,7 @@
 Welcome to the keycloak-spid-provider wiki!
 
-Here you'll find the steps required to successfully integrate your Keycloak environment with the SPID federation.
-
-The required configuration steps should follow this sequence:
+Here you'll find the steps required to successfully integrate your Keycloak environment with the SPID federation.  
+Make sure you read all of this before starting your implementation!
 
 1. [[Installing the SPID provider|Installing-the-SPID-provider]]
 2. [[Defining SPID IdPs|Defining-SPID-IdPs]]
