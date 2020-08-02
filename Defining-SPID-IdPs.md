@@ -30,4 +30,4 @@ Here you can specify which SPID Level you want to request to the IdP:
 
     _TIP: Remember to click the + symbol after adding an element, otherwise it won't be saved!_
 
-Repeat the operations above for each of the SPID IdPs. Now we are ready to [[compile our Service Provider metadata||Generating-SP-metadata]].
+Repeat the operations above for each of the SPID IdPs. Now we are ready to [[compile our Service Provider metadata|Generating-SP-metadata]].
