@@ -49,7 +49,7 @@ sudo install -C -o keycloak -g keycloak target/spid-provider.jar /opt/keycloak/s
 Make sure the paths and user/group names are correct for your system.
 
 Keycloak will automatically load the module in a couple of seconds. To verify that the module is loaded and
-active, open the Keycloak admin console and access the "Identity Providers" section. Choose the 'Add provider' 
-dropdown and you will find the "SPID" entry.
+active, open the Keycloak admin console and access the `Identity Providers` section. Choose the `Add provider`
+dropdown and you will find the `SPID` entry.
 
 Once the module is ready, you can proceed to [[define the SPID IdPs|Defining-SPID-IdPs]].
