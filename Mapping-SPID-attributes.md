@@ -8,12 +8,12 @@ strategy to fit your needs - just be consistent and look out for typos.
 For each Identity Provider, click on the `Edit` button and go to the `Mappers` tab. We'll have to create
 a new Mapper for each attribute we want to import.
 
-## UserName Attribute
-We'll start with the `UserName` attribute. Click on the `Create` button and set the following attributes:
+## User Name attribute
+We'll start with the `User Name` attribute. Click on the `Create` button and set the following attributes:
 
-| Name     | Mapper Type                     | Template                  |
-|----------|---------------------------------|---------------------------|
-| UserName | SPID Username Template Importer | ${ATTRIBUTE.fiscalNumber} |
+| Name      | Mapper Type                     | Template                  |
+|-----------|---------------------------------|---------------------------|
+| User Name | SPID Username Template Importer | ${ATTRIBUTE.fiscalNumber} |
 
 This setup means that all SPID users will have their username set to their `fiscalNumber` SAML assertion 
 value, lowercased according to the Keycloak convention (e.g. `tinit-jpqvqn30s18x699c`).
@@ -22,11 +22,28 @@ value, lowercased according to the Keycloak convention (e.g. `tinit-jpqvqn30s18x
 First Name, Last Name and Email address are essential to identify the user and need to be mapped to special
 Keycloak attributes. Use the following table as a reference for the three mappers needed:
 
-| Name      | Mapper Type             | Attribute Name | User Attribute Name |
-|-----------|-------------------------|----------------|---------------------|
-| FirstName | SPID Attribute Importer | name           | firstName           |
-| LastName  | SPID Attribute Importer | familyName     | lastName            |
-| Email     | SPID Attribute Importer | email          | email               |
+| Name       | Mapper Type             | Attribute Name | User Attribute Name |
+|------------|-------------------------|----------------|---------------------|
+| First Name | SPID Attribute Importer | name           | firstName           |
+| Last Name  | SPID Attribute Importer | familyName     | lastName            |
+| Email      | SPID Attribute Importer | email          | email               |
 
 ## Other attributes
+All of the other SPID attributes are optional and follow the same convention. I'll leave the 
+mapping table for sake of consistency:
+
+| Name            | Mapper Type             | Attribute Name | User Attribute Name |
+|-----------------|-------------------------|----------------|---------------------|
+| SPID Code       | SPID Attribute Importer | spidCode       | email               |
+| Gender          | SPID Attribute Importer | gender         | email               |
+| Birth Date      | SPID Attribute Importer | email          | email               |
+| Place of Birth  | SPID Attribute Importer | email          | email               |
+| County of Birth | SPID Attribute Importer | email          | firstName           |
+| Mobile Phone    | SPID Attribute Importer | email          | email               |
+| Address         | SPID Attribute Importer | email          | email               |
+| Digital Address | SPID Attribute Importer | email          | email               |
+| Company Name    | SPID Attribute Importer | email          | lastName            |
+| Company Address | SPID Attribute Importer | email          | email               |
+| VAT Number      | SPID Attribute Importer | email          | email               |
+
 TODO
