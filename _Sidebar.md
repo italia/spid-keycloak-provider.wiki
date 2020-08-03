@@ -5,4 +5,4 @@
 4. [[Mapping SPID attributes|Mapping-SPID-attributes]]
 5. [[Configuring the Authentication Flow|Configuring-the-Authentication-Flow]]
 6. [[Triggering SPID authentication|Triggering-SPID-authentication]]
-7. [[Open Issues|Open-issues]]
+7. [[Open issues and limitations|Open-issues-and-limitations]]
