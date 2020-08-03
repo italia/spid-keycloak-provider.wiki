@@ -1,7 +1,7 @@
 There are a few major issues with Keycloak that unfortunately prevent SPID login to be a trusted authentication mechanism. Please read these problems and try to understand whether they are indeed problematic in your scenario (they are for mine).
 
 ### 1) Users logging in with SPID can edit their data
-Unfortunately that's just the way Keycloak works. Once a user is logged in, it can access its `/account` portal and change his own name, password or email. You can block username changes, but that's it. Even blocking the account portal, a malicious user can invoke the Keycloak APIs directly to edit its own attributes. 
+Unfortunately that's just the way Keycloak works. Once a user is logged in, he can access its `/account` portal and change his own name, password or email. You can block username changes, but that's it. Even blocking the account portal, a malicious user can invoke the Keycloak APIs directly to edit its own attributes. 
 
 Setting the `Sync Mode` to `Force` somewhat mitigates this problem, i.e. the user data gets reset to the SPID values at the next SPID login, but this doesn't ensure the data has not been modified.
 
