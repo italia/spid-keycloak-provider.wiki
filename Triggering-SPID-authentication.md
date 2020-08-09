@@ -66,4 +66,4 @@ I had very good results by choosing the GET SPID Button template, and implementi
 
 The key is setting the `kc_idp_hint` parameter to the `Alias` value set in the Identity Provider configuration.
 
-That's it, you now have a realm that can successfully authenticate users with SPID and import their data in Keycloak's user store. Still there are [[a few important open points|open issues]] you should know about before setting up a solution in your Production environment.
+That's it, you now have a realm that can successfully authenticate users with SPID and import their data in Keycloak's user store. Still there are [[a few important open points|Open-issues-and-limitations]] you should know about before setting up a solution in your Production environment.
