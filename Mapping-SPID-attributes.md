@@ -18,15 +18,25 @@ We'll start with the `User Name` attribute. Click on the `Create` button and set
 This setup means that all SPID users will have their username set to their `fiscalNumber` SAML assertion 
 value, lowercased according to the Keycloak convention (e.g. `tinit-jpqvqn30s18x699c`).
 
+_**NOTE:** There is no limit on how many SPID providers a user can register to. By mapping the User Name attribute
+to the `fiscalNumber` assertion, if a user logs in with different SPID providers the two different accounts 
+will be mapped to the same Keycloak user. Make sure you selected the `Sync Mode: Force` value in the 
+[[Identity Provider configuration|Defining-SPID-IdPs#main-section]]!_
+
 ## Basic attributes
-First Name, Last Name and Email address are essential to identify the user and need to be mapped to special
-Keycloak attributes. Use the following table as a reference for the three mappers needed:
+First Name and Last Name are essential to identify the user and should be mapped to special
+Keycloak attributes. Use the following table as a reference for the two required mappers:
 
 | Name       | Mapper Type             | Attribute Name | User Attribute Name |
 |------------|-------------------------|----------------|---------------------|
 | First Name | SPID Attribute Importer | name           | firstName           |
 | Last Name  | SPID Attribute Importer | familyName     | lastName            |
-| Email      | SPID Attribute Importer | email          | email               |
+
+_**TIP:** You could be tempted to map the email assertion to the basic email Keycloak attribute.
+You can of course do that, but it has a pretty important side-effect: users can trigger the
+Forgot Password flow, and set a local password for the SPID account. If this happens, you can't
+trust the user to have a valid SPID session. It is much safer to map the email attribute to a
+SPID-specific attribute as described in the next paragraph._
 
 ## Other attributes
 All of the other SPID attributes are optional and follow the same convention. I'll leave the 
@@ -35,6 +45,7 @@ mapping table here for sake of consistency:
 | Name            | Mapper Type             | Attribute Name   | User Attribute Name   |
 |-----------------|-------------------------|------------------|-----------------------|
 | SPID Code       | SPID Attribute Importer | spidCode         | spid-spidCode         |
+| Email           | SPID Attribute Importer | email            | spid-email            |
 | Tax Id          | SPID Attribute Importer | fiscalNumber     | spid-fiscalNumber     |
 | Gender          | SPID Attribute Importer | gender           | spid-gender           |
 | Date of Birth   | SPID Attribute Importer | dateOfBirth      | spid-dateOfBirth      |
