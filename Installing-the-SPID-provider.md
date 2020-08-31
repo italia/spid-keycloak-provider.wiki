@@ -17,8 +17,8 @@ _TIP: If you can wait a bit, things are going to be easier once Keycloak 12.0.0 
 ```
 git clone https://github.com/keycloak/keycloak.git
 cd keycloak
-git fetch origin pull/7307/head pull/7294/head
-git pull --no-commit origin pull/7307/head pull/7294/head
+git fetch origin pull/7307/head
+git pull --no-commit origin pull/7307/head
 mvn -DskipTests -Pdistribution clean install
 ```
 
