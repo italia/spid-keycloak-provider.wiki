@@ -1,7 +1,7 @@
 ## Prerequisites
 In order to setup the SPID provider, you will need:
 
-* A working installation of Keycloak version 12.0.0, compiled with a couple of not-yet-merged extra pull requests. You will have to build it yourself, but it's not hard!
+* A working installation of the not-yet-release Keycloak version 12.0.0. You will have to build it yourself, but it's not hard!
 * The compiled module of this Keycloak SPID Provider.
 
 _TIP: If you can wait a bit, things are going to be easier once Keycloak 12.0.0 final is released._
@@ -13,12 +13,10 @@ _TIP: If you can wait a bit, things are going to be easier once Keycloak 12.0.0 
 
 ## Build
 
-### Keycloak 12.0.0 + patches
+### Keycloak 12.0.0
 ```
 git clone https://github.com/keycloak/keycloak.git
 cd keycloak
-git fetch origin pull/7307/head
-git pull --no-commit origin pull/7307/head
 mvn -DskipTests -Pdistribution clean install
 ```
 
