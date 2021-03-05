@@ -1,7 +1,7 @@
 The SPID federation requires a single metadata document for a service provider, while Keycloak generates a metadata document for each IdP. We need to take the _N_ metadata documents that Keycloak generates and join them in a new document that we'll have to host separately.
 
 ## Automatic SP metadata generation
-Starting from version 1.0.7, this provider can automatically generate and sign the SPID SP metadata document for the SPID federation. If you have filled in the required fields as described in the previous page, just look for the `SPID Service Provider Metadata` link in any of the SPID IdP settings page, or go directly at the address `http(s)://<host>:<port>/auth/realms/<realm_name>/spid-sp-metadata`. You can share the same link with AGID to complete the SPID onboarding process.
+Starting from version 1.0.7, this provider can automatically generate and sign the SPID SP metadata document for the SPID federation. If you have filled in the required fields as described in the previous page, just look for the `SPID Service Provider Metadata` link in any of the SPID IdP settings page, or go directly to the address `http(s)://<host>:<port>/auth/realms/<realm_name>/spid-sp-metadata`. You can share the same link with AGID to complete the SPID onboarding process.
 
 _TIP: Remember that all of the "shared" data in the metadata is actually set by the first SPID IdP in alphabetical order only! There is no need to copy the same data in all of the IdPs._
 
