@@ -1,4 +1,13 @@
-The SPID federation requires a single metadata document for a service provider, while Keycloak generates a metadata document for each IdP. We'll have to take the _N_ metadata documents that Keycloak generates and join them in a new document that we'll have to host separately.
+The SPID federation requires a single metadata document for a service provider, while Keycloak generates a metadata document for each IdP. We need to take the _N_ metadata documents that Keycloak generates and join them in a new document that we'll have to host separately.
+
+## Automatic SP metadata generation
+Starting from version 1.0.7, this provider can automatically generate and sign the SPID SP metadata document for the SPID federation. If you have filled in the required fields as described in the previous page, just look for the `SPID Service Provider Metadata` link in any of the SPID IdP settings page, or go directly at the address `http(s)://<host>:<port>/auth/realms/<realm_name>/spid-sp-metadata`. You can share the same link with AGID to complete the SPID onboarding process.
+
+_TIP: Remember that all of the "shared" data in the metadata is actually set by the first SPID IdP in alphabetical order only! There is no need to copy the same data in all of the IdPs._
+
+_TIP: The attribute mappings in the `AttributeConsumingService` section are automatically populated from the configured Mappers for the first SPID IdPs. As we haven't configured them yet, it is normal that this section is empty - you can proceed to [[define the attribute mappers|Mapping-SPID-attributes]] now._
+
+## Manual method
 
 To download the SP metadata documents for our providers, access the `Identity Providers` configuration screen and enter the `Edit` page for each of the Identity Providers defined. Look for the `SAML 2.0 Service Provider Metadata` link and download it.
 
@@ -6,10 +15,7 @@ _TIP: Make sure to give a sensible name to the downloaded documents, because the
 
 Now that you have the _N_ documents on your disk, copy one of them into a new one called `spmetadata.xml`. We will add the required sections to this document.
 
-## Removing the KeyName from the certificates
-First, remove any `<KeyName>` element from the document as they are not supported by some SPID IdPs (e.g. the SPID TestEnv).
-
-## Joining the Assertion Consumer Services
+### Joining the Assertion Consumer Services
 For each document you have downloaded, find its `AssertionConsumerService` element and copy it under the `SPSSODescriptor` in `spmetadata.xml`. Make sure to update the `index` attribute - there must not be any duplicates.
 
 The end result will look like this:
@@ -28,7 +34,7 @@ The end result will look like this:
 
 _TIP: The XML elements of metadata documents have a precise sequence. The `AssertionConsumerService` elements must be right one after the other._
 
-## Defining the Attribute Consuming Service
+### Defining the Attribute Consuming Service
 Now we'll need to declare an Attribute Consuming Service. Inside the `SPSSODescriptor` element, after the `AssertionConsumerService`s, add the following section:
 
 ```
@@ -62,7 +68,7 @@ Notice the `index` attribute on the `AttributeConsumingService` element: if you 
 
 _TIP: The XML elements of metadata documents have a precise sequence. Place the `AttributeConsumingService` element after the `AssertionConsumerService` elements._
 
-## Adding Organization details
+### Adding Organization details
 While not strictly required by the SPID federation rules, organizations should add a few descriptive details to the SP metadata:
 
 ```
