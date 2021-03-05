@@ -19,6 +19,16 @@ downloaded above. Click on the `Import` button;
   * **SAML Signature Key Name**: set to `None`;
   * **Attribute Consuming Service Index**: set to `1`. This corresponds to the index of the Attribute Consuming Service defined in your SP metadata - if you have more than one, you can change it to the value you need.
 
+The next attributes are used to automatically generate a SPID compliant SAML SP metadata document. If you plan on handcrafting your metadata document there is no need to fill them, but I strongly suggest to set them in order to have an automatically-built guideline for your customization. As the SPID SP metadata is actually the union of all of the metadata for the different IdPs, **you will only need to set those in the first SPID IdP in alphabetical order**. The values for all the other providers will be ignored, so just let them blank.
+
+  * **Attribute Consuming Service Names**: Comma separated list of localized service names. Each string should be entered in the format `<locale>|<text>`, i.e. `en|Online services,it|Servizi online`;
+  * **Organization Names**, **Organization Display Names**, **Organization URLs**: Localized data for the organization, same format as above;
+  * **Private SP**: set to `ON` if your organization is a private entity, `OFF` if it is a Public Administration;
+  * **IPA Code** (Public SP only): Enter the IPA Code of the Public Administration;
+  * **VAT Number**, **Fiscal Code** (Private SP only): Enter the VAT Number and the Fiscal Code of the private entity;
+  * **Company Name (Other)**, **Phone (Other)**, **Email (Other)**: Technical contact info for the organization;
+  * **Company Name (Billing)**, **Phone (Billing)**, **Email (Billing)** (Private SP only): Billing contact info for the organization.
+
 ### Requested AuthnContext Constraints section
 Here you can specify which SPID Level you want to request to the IdP:
 
