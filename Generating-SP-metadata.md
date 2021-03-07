@@ -86,4 +86,4 @@ While not strictly required by the SPID federation rules, organizations should a
 _TIP: The XML elements of metadata documents have a precise sequence. Make sure the `Organization` element is the very last one in the document._
 
 ## Publishing the Service Provider metadata
-Now that the metadata document is complete, you should publish it at a publicly reachable address on one of your domains and share it with the federation central administration. While they do their job, we'll continue with [[defining the attribute mappers|Mapping-SPID-attributes]].
+Now that the metadata document is complete, you should publish it at a publicly reachable address on one of your domains and share it with the federation central administration. While they do their job, we'll [[configure the Authentication flow|Configuring-the-Authentication-Flow]].
