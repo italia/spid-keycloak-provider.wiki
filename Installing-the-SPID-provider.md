@@ -4,21 +4,6 @@ In order to setup the SPID provider, you will need:
 * A working installation of Keycloak version 12.0.0+.
 * The compiled module of this Keycloak SPID Provider.
 
-## Build requirements
-* git
-* JDK8+
-* Maven
-
-## Build
-
-```
-git clone https://github.com/lscorcia/keycloak-spid-provider.git
-cd keycloak-spid-provider
-mvn clean package
-```
-
-This will generate the archive `./target/keycloak-spid-provider.jar`.
-
 ## Installation
 This provider should be deployed as a module, i.e. copied under `{$KEYCLOAK_PATH}/standalone/deployments/`, 
 with the right permissions. Keycloak will take care of loading the module, no restart needed.
