@@ -5,8 +5,8 @@ Make sure you read all of this before starting your implementation!
 
 1. [[Installing the SPID provider|Installing-the-SPID-provider]]
 2. [[Defining SPID IdPs|Defining-SPID-IdPs]]
-3. [[Generating SP metadata|Generating-SP-metadata]]
-4. [[Mapping SPID attributes|Mapping-SPID-attributes]]
+3. [[Mapping SPID attributes|Mapping-SPID-attributes]]
+4. [[Generating SP metadata|Generating-SP-metadata]]
 5. [[Configuring the Authentication Flow|Configuring-the-Authentication-Flow]]
 6. [[Triggering SPID authentication|Triggering-SPID-authentication]]
 7. [[Open issues and limitations|Open-issues-and-limitations]]
