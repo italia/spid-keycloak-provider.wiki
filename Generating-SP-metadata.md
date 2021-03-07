@@ -8,6 +8,7 @@ _TIP: Remember that all of the "shared" data in the metadata is actually set by 
 _TIP: The attribute mappings in the `AttributeConsumingService` section are automatically populated from the configured Mappers for the first SPID IdPs. As we haven't configured them yet, it is normal that this section is empty - you can proceed to [[define the attribute mappers|Mapping-SPID-attributes]] now._
 
 ## Manual method
+If for any reason the automatic metadata generation is not enough for your needs, you can always manually edit the metadata document. In this case I strongly suggest starting from the automatically generated document described above. However, if you really like the smell of handcrafted, artisanal SAML SP metadata documents, you can always build one yourself. The basic idea is that you'll have to join all of the individual SP metadata documents for each SPID IdP, join them together, apply the changes you need and then sign the resulting document.
 
 To download the SP metadata documents for our providers, access the `Identity Providers` configuration screen and enter the `Edit` page for each of the Identity Providers defined. Look for the `SAML 2.0 Service Provider Metadata` link and download it.
 
@@ -69,21 +70,30 @@ Notice the `index` attribute on the `AttributeConsumingService` element: if you 
 _TIP: The XML elements of metadata documents have a precise sequence. Place the `AttributeConsumingService` element after the `AssertionConsumerService` elements._
 
 ### Adding Organization details
-While not strictly required by the SPID federation rules, organizations should add a few descriptive details to the SP metadata:
+Starting with [[SPID Notice n. 29v3|https://www.agid.gov.it/sites/default/files/repository_files/spid-avviso-n29v3-specifiche_sp_pubblici_e_privati.pdf]], organizations must add a few descriptive details to the SP metadata:
 
 ```
 <SPSSODescriptor>
 ...
-	<Organization>
-		<OrganizationName xml:lang="en">My organization name</md:OrganizationName>
-		<OrganizationDisplayName xml:lang="en">My organization display name</md:OrganizationDisplayName>
-		<OrganizationURL xml:lang="en">https://my.organization.url</md:OrganizationURL>
-	</Organization>
+  <Organization>
+    <OrganizationName xml:lang="en">My organization name</md:OrganizationName>
+    <OrganizationDisplayName xml:lang="en">My organization display name</md:OrganizationDisplayName>
+    <OrganizationURL xml:lang="en">https://my.organization.url</md:OrganizationURL>
+  </Organization>
+  <ContactPerson contactType="other">
+    <Extensions>
+      <spid:IPACode xmlns:spid="https://spid.gov.it/saml-extensions">your_public_administration_id</spid:IPACode>
+      <spid:Public xmlns:spid="https://spid.gov.it/saml-extensions"/>
+    </Extensions>
+    <EmailAddress>tech@localhost</EmailAddress>
+  </ContactPerson>
 ...
 </SPSSODescriptor>
 ```
 
+Please refer to the above mentioned notice for the details about the specific extensions applicable to your organization.
+
 _TIP: The XML elements of metadata documents have a precise sequence. Make sure the `Organization` element is the very last one in the document._
 
 ## Publishing the Service Provider metadata
-Now that the metadata document is complete, you should publish it at a publicly reachable address on one of your domains and share it with the federation central administration. While they do their job, we'll [[configure the Authentication flow|Configuring-the-Authentication-Flow]].
+Now that the SP metadata document is complete, you should share its publicly reachable address with the federation central administration to start the onboarding process. While they do their job, we'll [[configure the Authentication flow|Configuring-the-Authentication-Flow]].
