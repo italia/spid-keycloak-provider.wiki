@@ -1,7 +1,7 @@
 ## Prerequisites
 In order to setup the SPID provider, you will need:
 
-* A working installation of Keycloak version 12.0.0+.
+* A working installation of Keycloak version 13.0.0+.
 * The compiled module of this Keycloak SPID Provider.
 
 ## Installation
