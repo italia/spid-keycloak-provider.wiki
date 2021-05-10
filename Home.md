@@ -11,3 +11,4 @@ Make sure you read all of this before starting your implementation!
 6. [[Triggering SPID authentication|Triggering-SPID-authentication]]
 7. [[Open issues and limitations|Open-issues-and-limitations]]
 8. [[Manual build instructions|Build-instructions]]
+9. [[Compliance tests results|Compliance-tests-results]]
