@@ -1,6 +1,6 @@
 During the initial onboarding process, the SPID federation administration runs a large list of compliance tests to verify that the Service Provider handles correctly any malformed response it may receive. This is the complete list of checks that is executed and that all implementations must pass in order to proceed with the federation process. Most of them should already be handled by Keycloak SAML implementation, but some are really nitpicky, so they had to be custom coded.
 
-Please open an [issue](https://github.com/lscorcia/keycloak-spid-provider/issues) if you can help me fill this table with the appropriate outcome for the tests I have not run yet.
+Please open an [issue](https://github.com/italia/keycloak-spid-provider/issues) if you can help me fill this table with the appropriate outcome for the tests I have not run yet.
 
 | Check ID          | Official Description                                                                                                               | Tested (Y/N) | Test result (OK/KO) | Validator (Keycloak/Custom) |
 |-------------------|------------------------------------------------------------------------------------------------------------------------------------|:------------:|:-------------------:|:---------------------------:|
