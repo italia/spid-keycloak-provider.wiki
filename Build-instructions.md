@@ -6,8 +6,8 @@
 ## Build
 
 ```
-git clone https://github.com/lscorcia/keycloak-spid-provider.git
-cd keycloak-spid-provider
+git clone https://github.com/italia/spid-keycloak-provider.git
+cd spid-keycloak-provider
 mvn clean package
 ```
 
