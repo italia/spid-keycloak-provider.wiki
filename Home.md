@@ -1,4 +1,4 @@
-Welcome to the keycloak-spid-provider wiki!
+Welcome to the spid-keycloak-provider wiki!
 
 Here you'll find the steps required to successfully integrate your Keycloak environment with the SPID federation.  
 Make sure you read all of this before starting your implementation!
