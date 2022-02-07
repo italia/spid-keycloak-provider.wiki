@@ -24,6 +24,7 @@ downloaded above. Click on the `Import` button;
   * **Validate Signature**: set to `ON`;
   * **Sign Service Provider Metadata**: set to `ON`;
   * **SAML Signature Key Name**: set to `None`;
+  * **Force Authentication**: must be set to `ON` to be able to use SPID Authentication level 2 or 3;
   * **Attribute Consuming Service Index**: set to `1`. This corresponds to the index of the Attribute Consuming Service defined in your SP metadata - if you have more than one, you can change it to the value you need.
 
 The next attributes are used to automatically generate a SPID compliant SAML SP metadata document. If you plan on handcrafting your metadata document there is no need to fill them, but I strongly suggest to set them in order to have an automatically-built guideline for your customization. As the SPID SP metadata is actually the union of all of the metadata for the different IdPs, **you will only need to set those in the first SPID IdP in alphabetical order**. The values for all the other providers will be ignored, so just let them blank.
