@@ -41,7 +41,7 @@ The next attributes are used to automatically generate a SPID compliant SAML SP 
 Here you can specify which SPID Level you want to request to the IdP:
 
   * **Comparison**: set to `Minimum` or `Exact` depending on your needs;
-  * **AuthnContext ClassRefs**: enter - in order from the most preferred to the least preferred - one or more of the SPID Authentication Level classes. Valid values are:  
+  * **AuthnContext ClassRefs**: only one AuthnContexClassRef element MUST be present - valid values are:  
     * `https://www.spid.gov.it/SpidL3`
     * `https://www.spid.gov.it/SpidL2`
     * `https://www.spid.gov.it/SpidL1`
